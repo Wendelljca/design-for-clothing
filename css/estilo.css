@@ -1,0 +1,167 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+body {
+    background-color: rgb(172, 159, 151);
+    margin: 0;
+    font-family: "Belleza", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.main {
+    background-color: #d4ccba;
+    margin: 0 auto;
+    width: 1400px;
+}
+.menu {
+    text-align: center;
+}
+#menu ul {
+    margin: 0;
+    padding: 30px;
+    background-color: #8d7558;
+    list-style: none;
+}
+#menu ul li {
+    display: inline;
+}
+#menu ul li a {
+    text-decoration: none;
+    color: #000000;
+    padding: 25px;
+    font-size: 30px;
+    justify-content: center;
+    position: relative;
+    transition: 0.5s;
+}
+#menu ul li a:hover {
+    transform: scale(2);
+    color: #cfcbc1;
+}
+.banner01 {
+    padding: 0;
+    margin: 0;
+    width: 1400px;
+    margin: 0;
+    height: auto;
+}
+.conteudo_central {
+    background-color: #d4ccba;
+    margin: 0;
+}
+.destaqueP, .destaqueQ, .destaqueG, .destaqueC {
+    background-color: #8d7558;
+    border-radius: 10px;
+    justify-content: center;
+    position: relative;
+    transition: 0.5s;
+}
+.destaqueP:hover, .destaqueQ:hover, .destaqueG:hover, .destaqueC:hover {
+    transform: scale(2);
+    background-color: #3a1a0888;
+    border-radius: 15px;
+}
+.destaqueP {
+    background-color: #58392688;
+    border-radius: 15px;
+}
+.texto {
+    border-radius: 0px 0px 20px 20px;
+    background-color: #bf9663;
+    padding: 20px;
+    margin: -4px 0px 80px 0px;
+    text-align: justify;
+    font-size: 20px;
+    background-position: center;
+    text-align: center;
+}
+.texto h1 {
+    color: #141414;
+}
+.texto h1 span {
+    color: rgb(114, 87, 59);
+}
+.texto p span {
+    color: rgb(173, 159, 146);
+    background-color: #000000;
+}
+h1 {
+    font-family: "Cinzel Decorative", serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 40px;
+}
+.roupas_e_texto_fundo {
+    border-radius: 20px;
+    padding: 15px;
+}
+.roupas {
+    margin: 35px 0 0 0;
+    width: 1400px;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.conjunto_texto {
+    margin: 0 0 0 15px;
+    gap: 30px;
+    display: flex;
+}
+.texto_das_imagens, .texto_das_imagens1, .texto_das_imagens2 {
+    font-size: 55px;
+    text-align: center;
+    text-decoration: overline;
+}
+.texto_das_imagens {
+    padding: 40px 0 0px 150px;
+    color: #8b693c;
+}
+.texto_das_imagens1 {
+    padding: 40px 0 0 170px;
+    color: #86521d;
+}
+.texto_das_imagens2 {
+    color: #4d2f11;
+   padding: 40px 0 0 205px;
+}
+.mulher01, .mulher02, .homem {
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.534);
+    position: relative;
+    width: 400px;
+    border-radius: 20px;
+    background-color: #a06326;
+    transition: 0.5s ;
+}
+.mulher01:hover, .mulher02:hover, .homem:hover {
+    width: 410px;
+}
+.texto_final {
+    text-align: center;
+    padding: 20px;
+    margin: 80px 10px 0px 10px;
+}
+.texto_final span {
+    color: rgb(145, 123, 102);
+}
+.texto_final1 {
+    font-size: 20px;
+    text-align: center;
+    margin: 10px 10px 50px 10px;
+}
+.texto_final1 span {
+    color: rgb(209, 194, 184);
+    background-color: #000000;
+}
+.rodape {
+    border-radius: 20px 20px 0 0;
+    background-color: #8d7558;
+}
+.texto_rodape {
+    padding: 30px;
+    text-align: center;
+    font-size: 40px;
+    color: #c5b49c;
+}

@@ -1,0 +1,113 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+body {
+    background-color: rgb(172, 159, 151);
+    margin: 0;
+    font-family: "Belleza", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.main {
+    background-color: #d4ccba;
+    margin: 0 auto;
+    width: 1400px;
+}
+.menu {
+    text-align: center;
+}
+#menu ul {
+    margin: 0;
+    padding: 30px;
+    background-color: #8d7558;
+    list-style: none;
+}
+#menu ul li {
+    display: inline;
+}
+#menu ul li a {
+    text-decoration: none;
+    color: #000000;
+    padding: 25px;
+    font-size: 30px;
+    justify-content: center;
+    position: relative;
+    transition: 0.5s;
+}
+#menu ul li a:hover {
+    transform: scale(2);
+    color: #cfcbc1;
+}
+.banner01 {
+    padding: 0;
+    margin: 0;
+    width: 1400px;
+    margin: 0;
+    height: auto;
+    border-radius: 0 0 20px 20px;
+}
+.conteudo_central {
+    background-color: #d4ccba;
+    margin: 0;
+}
+.destaqueP, .destaqueQ, .destaqueG, .destaqueC {
+    background-color: #8d7558;
+    border-radius: 10px;
+    justify-content: center;
+    position: relative;
+    transition: 0.5s;
+}
+.destaqueP:hover, .destaqueQ:hover, .destaqueG:hover, .destaqueC:hover {
+    transform: scale(2);
+    background-color: #3a1a0888;
+    border-radius: 15px;
+}
+.destaqueG {
+    background-color: #58392688;
+    border-radius: 15px;
+}
+.conteudo_G {
+    width: 1400px;
+    height: auto;
+}
+.titulo {
+    text-align: center;
+    padding: 10px;
+}
+
+.titulo h1 {
+    font-family: "Cinzel Decorative", serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 70px;
+    color: #000000;
+}
+.titulo h1 span {
+    color: rgb(145, 123, 102);
+    text-decoration: underline;
+}
+.conteudo_G .galeria img{
+    background-color: rgb(116, 102, 88);
+    width: 400px;
+    border: none;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.534);
+    width: 450px;
+    border-radius: 20px;
+}
+.conteudo_G .galeria {
+    margin: 0 0 60px 0 ;
+    padding: 20px;
+    column-count: 3;
+    column-gap: 0px;
+}
+.rodape {
+    border-radius: 20px 20px 0 0;
+    background-color: #8d7558;
+}
+.texto_rodape {
+    padding: 30px;
+    text-align: center;
+    font-size: 40px;
+    color: #c5b49c;
+}

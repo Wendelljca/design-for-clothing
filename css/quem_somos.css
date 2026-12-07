@@ -1,0 +1,137 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+body {
+    background-color: rgb(107, 81, 65);
+    margin: 0;
+    font-family: "Belleza", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.main {
+    background-color: #d4ccba;
+    margin: 0 auto;
+    width: 1400px;
+}
+.menu {
+    text-align: center;
+}
+#menu ul {
+    margin: 0;
+    padding: 30px;
+    background-color: #8d7558;
+    list-style: none;
+}
+#menu ul li {
+    display: inline;
+}
+#menu ul li a {
+    text-decoration: none;
+    color: #000000;
+    padding: 25px;
+    font-size: 30px;
+    justify-content: center;
+    position: relative;
+    transition: 0.5s;
+}
+#menu ul li a:hover {
+    transform: scale(2);
+    color: #cfcbc1;
+}
+.destaqueP, .destaqueQ, .destaqueG, .destaqueC {
+    background-color: #8d7558;
+    border-radius: 10px;
+    justify-content: center;
+    position: relative;
+    transition: 0.5s;
+}
+.destaqueP:hover, .destaqueQ:hover, .destaqueG:hover, .destaqueC:hover {
+    transform: scale(2);
+    background-color: #3a1a0888;
+    border-radius: 15px;
+}
+.destaqueQ {
+    background-color: #58392688;
+    border-radius: 15px;
+}
+.contents {
+    margin: 20px 0 0 0;
+    padding: 0;
+    width: 1400px;
+    height: 466.7px;
+    background-color: #c5b49c;
+}
+.conteudo_Q {
+    padding: 0;
+    margin: 0 0 0 0;
+    width: 1400px;
+    height: 850px;
+}
+.content_left {
+    float: left;
+    width: 700px;
+    float: left;
+}
+.content_right {
+    float: right;
+    width: 700px;
+    height: 500px;
+
+}
+.text {
+    margin: 10px 20px 0px 20px;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    text-align: left;
+}
+.text span {
+    color: rgb(209, 194, 184);
+    background-color: #000000;
+}
+h1 {
+    font-family: "Cinzel Decorative", serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 40px;
+}
+.content_bottom {
+    margin: 50px 50px 0px 50px;
+}
+.content_bottom h1 {
+    text-align: center;
+}
+.content_bottom p {
+    text-align: center;
+}
+.content_bottom h1 span {
+    color: rgb(145, 123, 102);
+}
+.imagem {
+    margin: 0 0px 0 0px;
+    background-color: #8d7558;
+}
+.text_right {
+    padding: 0 0 0px 0;
+    max-width: 690px;
+    text-align: right;
+    font-style: oblique;
+}
+.content_right h1 {
+    background-color: #0f0f0f;
+    margin: 0px 0px 0px 0px;
+    text-align: center;
+    align-items: center;
+    color: rgb(145, 123, 102);
+}
+.rodape {
+    border-radius: 20px 20px 0 0;
+    background-color: #8d7558;
+}
+.texto_rodape {
+    padding: 30px;
+    text-align: center;
+    font-size: 40px;
+    color: #c5b49c;
+}

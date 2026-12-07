@@ -1,0 +1,149 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+body {
+    background-color: rgb(172, 159, 151);
+    margin: 0;
+    font-family: "Belleza", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.main {
+    background-color: #d4ccba;
+    margin: 0 auto;
+    width: 1400px;
+}
+.menu {
+    text-align: center;
+}
+#menu ul {
+    margin: 0;
+    padding: 30px;
+    background-color: #8d7558;
+    list-style: none;
+}
+#menu ul li {
+    display: inline;
+}
+#menu ul li a {
+    text-decoration: none;
+    color: #000000;
+    padding: 25px;
+    font-size: 30px;
+    justify-content: center;
+    position: relative;
+    transition: 0.5s;
+}
+#menu ul li a:hover {
+    transform: scale(2);
+    color: #cfcbc1;
+}
+.banner01 {
+    padding: 0;
+    margin: 0;
+    width: 1400px;
+    margin: 0;
+    height: auto;
+}
+.conteudo_central {
+    background-color: #d4ccba;
+    margin: 0;
+}
+.destaqueP, .destaqueQ, .destaqueG, .destaqueC {
+    background-color: #8d7558;
+    border-radius: 10px;
+    justify-content: center;
+    position: relative;
+    transition: 0.5s;
+}
+.destaqueP:hover, .destaqueQ:hover, .destaqueG:hover, .destaqueC:hover {
+    transform: scale(2);
+    background-color: #3a1a0888;
+    border-radius: 15px;
+}
+.destaqueC {
+    background-color: #58392688;
+    border-radius: 15px;
+}
+.content_central {
+   margin: 0 auto;
+   width: 200px;
+   padding: 0 400px 0 0;
+}
+h1 {
+    font-size: 50px;
+    text-align: center;
+    color: #8d5e3b;
+    font-family: "Cinzel Decorative", serif;
+    font-weight: 700;
+    font-style: normal;
+}
+h2 {
+    font-size: 35px;
+    text-align: center;
+    color: #3a3333;
+}
+.formulario, .feedback {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.formulario input, .feedback input {
+    width: 480px;
+    padding: 10px;
+    margin: 2px 0 0px 0px;
+    border-radius: 8px;
+    border: 2px solid #ffffff;
+    color: #3b3b3b;
+    transition: all 0.5s ease;
+    font-size: 20px;
+    resize: none;
+    overflow-wrap: break-word;
+    outline: none;
+}
+.formulario input:focus, .feedback input:focus {
+    color: #ffffff;
+    border-color: #3b3530;
+    background-color: #3b3530;
+    font-size: 21px;
+    outline: none;
+}
+.feedback input {
+    width: 480px;
+}
+.caixa {
+    width: 600px;
+    background-image: url(/imagens/4861242.jpg);
+    background-position: center;
+    padding: 10px;
+    margin: 20px 0 20px 0;
+    border-radius: 40px;
+}
+button {
+    width: 250px;
+    height: 35px;
+    margin: 15px 0 40px 0;
+    color: #000000;
+    background-color: #aa815e;
+    border: 3px solid #aa815e;
+    border-radius: 20px;
+    transition: 0.1s;
+}
+button:active {
+    border-color: #4e4137;
+    background-color: #4e4137;
+    transform: scale(1.1);
+}
+.rodape {
+    border-radius: 20px 20px 0 0;
+    background-color: #8d7558;
+}
+.texto_rodape {
+    padding: 30px;
+    text-align: center;
+    font-size: 40px;
+    color: #c5b49c;
+}
