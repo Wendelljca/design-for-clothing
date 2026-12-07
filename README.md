@@ -34,10 +34,3 @@ design-for-clothing/
 ├── css/             # Estilos de cada página
 └── imagens/         # Imagens da loja e dos produtos
 ```
-
-## Autor
-
-Wendell Junio Costa Albuquerque — estudante de Ciência da Computação, em busca de estágio em desenvolvimento front-end/web.
-
-- GitHub: https://github.com/Wendelljca
-- LinkedIn: https://www.linkedin.com/in/wendell-junio-704825365/
